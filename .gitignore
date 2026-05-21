@@ -1,0 +1,33 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+**/node_modules/
+dist/
+build/
+
+# Env
+.env
+**/.env
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Firebase
+firebase-adminsdk.json
+
+# Docker
+*.pid
+
+# VS Code
+.vscode/
+
+# Build
+build/
+coverage/
